@@ -1,16 +1,39 @@
-# WINRDP
-How to use 
+# WINRDP Fintech Creator Payments Platform
 
-Just Fork this Repository, Go to Actions tab, Select the Windows-CRD workflow. Then select Run Workflow fill the following data in CRD Code and your Pin in the fields. After that, Press Start.
+Production-structured fintech SaaS backend for creator payment infrastructure.
 
-Input the following code in the fields.
+## Stack
+- Node.js + Express (modular)
+- PostgreSQL + Prisma
+- Redis + BullMQ workers
+- JWT auth (access/refresh)
+- bcrypt password hashing
+- Zod validation
+- EJS for dynamic hosted landing pages
 
-Get the Windows (Powershell) command from here:
+## Core Architecture Rules Implemented
+- Webhook-driven payment confirmation (frontend not trusted)
+- Gateway signature verification before processing
+- Idempotency key for webhook processing
+- Raw webhook payload persistence
+- Atomic database transactions for financial flows
+- Ledger-based balances (`ledger_entries` source of truth)
+- 40% rolling reserve hold with 7-day release job
+- KYC-gated withdrawals
 
-https://remotedesktop.google.com/headless
+## Key Modules
+- `src/services/gateways/razorpay.js` gateway adapter
+- `src/services/paymentService.js` payment + ledger booking
+- `src/services/ledgerService.js` derived balances only
+- `src/services/payoutService.js` withdrawal flow
+- `src/services/riskService.js` risk flag generation
+- `src/controllers/adminController.js` admin control panel API
+- `src/routes/landingRoutes.js` hosted course pages `/:username/:slug`
 
-Enter you Six digit Pin code to Login
-
-(Any Six digit Pin)
-
-Thats it... After 2-3 min of Initialize, Check your CRD Application or Account.
+## Run
+```bash
+npm install
+cp .env.example .env
+npm run prisma:generate
+npm run dev
+```

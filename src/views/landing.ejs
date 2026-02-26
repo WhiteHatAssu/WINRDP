@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= page.hero?.title || 'Course' %></title>
+  </head>
+  <body>
+    <h1><%= page.hero?.title %></h1>
+    <p><%= page.description?.text %></p>
+    <h2>Curriculum</h2>
+    <pre><%= JSON.stringify(page.curriculum, null, 2) %></pre>
+    <h2>Instructor</h2>
+    <pre><%= JSON.stringify(page.instructor, null, 2) %></pre>
+    <h2>Price</h2>
+    <pre><%= JSON.stringify(page.price, null, 2) %></pre>
+    <hr />
+    <p><strong>Terms:</strong> By purchasing, customer agrees to platform terms.</p>
+    <p><strong>Refund Policy:</strong> Refunds are processed as per creator and platform policy.</p>
+  </body>
+</html>
