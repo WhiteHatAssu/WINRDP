@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560">
+  <rect width="900" height="560" fill="#f2faf5"/>
+  <rect x="25" y="25" width="850" height="510" rx="24" fill="#fff" stroke="#4aa167" stroke-width="8"/>
+  <text x="450" y="170" text-anchor="middle" font-size="72" font-family="Arial" font-weight="700" fill="#2f8f4a">ICEGATE</text>
+  <text x="450" y="250" text-anchor="middle" font-size="34" font-family="Arial" fill="#2f4056">Indian Customs EDI Gateway</text>
+  <path d="M250 390h400" stroke="#2f8f4a" stroke-width="14" stroke-linecap="round"/>
+  <path d="M330 390v-55h240v55" fill="none" stroke="#1f6fbf" stroke-width="12"/>
+  <circle cx="450" cy="355" r="26" fill="#76c043"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560">
+  <rect width="900" height="560" fill="#f3f8fe"/>
+  <rect x="25" y="25" width="850" height="510" rx="24" fill="#fff" stroke="#1f6fbf" stroke-width="8"/>
+  <text x="450" y="170" text-anchor="middle" font-size="72" font-family="Arial" font-weight="700" fill="#1f6fbf">GST</text>
+  <text x="450" y="250" text-anchor="middle" font-size="34" font-family="Arial" fill="#2f4056">Goods & Services Tax</text>
+  <rect x="260" y="300" width="380" height="120" rx="14" fill="#eef5ff" stroke="#6aa4dd" stroke-width="4"/>
+  <text x="450" y="372" text-anchor="middle" font-size="34" font-family="Arial" font-weight="700" fill="#1f6fbf">REGISTERED</text>
+</svg>
