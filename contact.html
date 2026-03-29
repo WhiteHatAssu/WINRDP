@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | VNS Trade World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html"><span class="brand-mark">VNS</span><span>VNS TRADE <b>WORLD</b></span></a><nav class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="products.html">Products</a><a href="certificates.html">Certificates</a><a class="active" href="contact.html">Contact</a></nav><a class="btn btn-primary" href="contact.html">Get Quote</a></div></header>
+  <main>
+    <section class="section">
+      <div class="container contact-grid">
+        <article class="panel">
+          <h1 style="margin-top:0;font-family:Poppins,sans-serif;color:#11263f;">Send Your Enquiry</h1>
+          <p>When this form is submitted, enquiry details are sent to <strong>b2bwebdept@gmail.com</strong>.</p>
+          <ul class="list">
+            <li>Phone: +91 84486 45968</li>
+            <li>Email: info@vnstradeworld.com</li>
+            <li>Website: www.vnstradeworld.com</li>
+            <li>Address: Sarvhit Apartment, Flat Number 528, Sec 17A Dwarka, New Delhi, 110075</li>
+          </ul>
+        </article>
+
+        <article class="panel">
+          <form action="https://formsubmit.co/b2bwebdept@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="New Enquiry - VNS Trade World Website">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_next" value="https://www.vnstradeworld.com/thank-you.html">
+
+            <div class="form-grid">
+              <div class="field"><label for="name">Full Name</label><input id="name" name="name" required></div>
+              <div class="field"><label for="country">Country</label><input id="country" name="country" required></div>
+              <div class="field"><label for="email">Email</label><input id="email" type="email" name="email" required></div>
+              <div class="field"><label for="phone">Phone / WhatsApp</label><input id="phone" name="phone" required></div>
+              <div class="field full"><label for="product">Product</label><select id="product" name="product" required><option value="">Select product</option><option>Apple</option><option>Rice (Basmati)</option><option>Rice (Non-Basmati)</option><option>Guavas</option><option>Mangoes</option><option>Onions</option></select></div>
+              <div class="field full"><label for="quantity">Quantity</label><input id="quantity" name="quantity" placeholder="e.g. 1 x 20ft container"></div>
+              <div class="field full"><label for="message">Requirement Details</label><textarea id="message" name="message" required></textarea></div>
+            </div>
+            <button class="btn btn-primary" type="submit">Submit Enquiry</button>
+            <p class="note">Note: On first use, FormSubmit may ask email verification for delivery activation.</p>
+          </form>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-wrap"><p><strong>VNS TRADE WORLD</strong></p><p>Sarvhit Apartment, Flat Number 528, Sec 17A Dwarka, New Delhi, 110075</p></div></footer>
+</body>
+</html>

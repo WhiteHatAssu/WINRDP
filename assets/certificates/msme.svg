@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560">
+  <rect width="900" height="560" fill="#f4faf1"/>
+  <rect x="25" y="25" width="850" height="510" rx="24" fill="#fff" stroke="#76c043" stroke-width="8"/>
+  <text x="450" y="170" text-anchor="middle" font-size="72" font-family="Arial" font-weight="700" fill="#1f6fbf">MSME</text>
+  <text x="450" y="250" text-anchor="middle" font-size="34" font-family="Arial" fill="#2f4056">Micro, Small & Medium Enterprises</text>
+  <circle cx="450" cy="350" r="85" fill="#e8f5dd" stroke="#76c043" stroke-width="8"/>
+  <text x="450" y="365" text-anchor="middle" font-size="32" font-family="Arial" font-weight="700" fill="#3a7e21">VERIFIED</text>
+</svg>
